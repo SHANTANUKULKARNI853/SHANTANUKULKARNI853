@@ -13,22 +13,20 @@
 
 ## `> whoami`
 
-<div align="center">
+⚡ **Full Stack Developer | Building Ideas Into Real-World Applications**
 
-<img src="https://img.shields.io/badge/ROLE-JUNIOR%20WEB%20DEVELOPER-05d9e8?style=for-the-badge&labelColor=0d0221" alt="role" />
-<img src="https://img.shields.io/badge/FOCUS-SMOOTH%20%E2%80%A2%20RESPONSIVE%20%E2%80%A2%20ACCESSIBLE-ff2a6d?style=for-the-badge&labelColor=0d0221" alt="focus" />
+I'm a **Full Stack Developer** passionate about building practical, scalable, and intuitive applications. I enjoy turning complex problems into clean solutions, crafting seamless user experiences, and exploring how emerging technologies can make software smarter.
 
-</div>
+| | **Focus** | **Details** |
+|---|---|---|
+| 🚀 | **Building** | Full-stack applications, real-time systems, and AI-powered solutions |
+| 💻 | **Frontend** | React.js, JavaScript, TypeScript, HTML5, CSS3, Tailwind CSS |
+| ⚙️ | **Backend** | Node.js, Express.js, REST APIs, Java, Spring |
+| 🗄️ | **Data & Tools** | MongoDB, PostgreSQL, MySQL, Prisma, Git, Postman |
+| 🧠 | **Mindset** | Problem-solving, clean architecture, and continuous improvement |
+| 🌱 | **Exploring** | AI integration, system design, and modern development practices |
 
-> ⚡ I'm a **Junior Web Developer** who loves creating **smooth, responsive and accessible** web experiences with **React, JavaScript, HTML & CSS**.
-
-| | Mission | Details |
-|:-:|:--|:--|
-| 🔭 | **Building** | Real-world projects in **e-commerce**, **AI** and **UI development** |
-| 🧩 | **Code philosophy** | **Clean, reusable code** and **user-friendly design** |
-| 🐛 | **Superpower** | Natural problem-solver: debugging tricky issues is my favourite kind of puzzle |
-| 🌱 | **Leveling up** | Full-stack skills: `Node` · `Express` · `MongoDB` · `Spring` |
-| 📚 | **Motto** | Always learning, always shipping |
+> **My philosophy:** Write code that solves problems, build things that matter, and never stop getting better.
 
 ```js
 const shantanu = {
@@ -85,10 +83,6 @@ const shantanu = {
 <br/>
 
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SHANTANUKULKARNI853&theme=2077&utcOffset=5.5" alt="productive time" />
-
-<br/>
-
-<img src="https://ghchart.rshah.org/ff2a6d/SHANTANUKULKARNI853" alt="contribution chart" width="95%" />
 
 </div>
 

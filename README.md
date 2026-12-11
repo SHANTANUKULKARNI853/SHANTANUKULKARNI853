@@ -95,7 +95,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Talk is cheap. Show me the code."* — **Linus Torvalds**
+> 💬 *"Good design is as little design as possible."* — **Dieter Rams**
 <!-- QUOTE:END -->
 
 </div>

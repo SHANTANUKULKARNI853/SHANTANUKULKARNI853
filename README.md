@@ -13,13 +13,22 @@
 
 ## `> whoami`
 
-I'm a **Junior Web Developer** who loves creating **smooth, responsive and accessible** web experiences with React, JavaScript, HTML & CSS.
+<div align="center">
 
-- 🔭 Building real-world projects in **e-commerce**, **AI** and **UI development**
-- 🧩 I care about **clean, reusable code** and **user-friendly design**
-- 🐛 Natural problem-solver: debugging tricky issues is my favourite kind of puzzle
-- 🌱 Leveling up my full-stack skills (Node, Express, MongoDB, Spring)
-- 📚 Always learning, always shipping
+<img src="https://img.shields.io/badge/ROLE-JUNIOR%20WEB%20DEVELOPER-05d9e8?style=for-the-badge&labelColor=0d0221" alt="role" />
+<img src="https://img.shields.io/badge/FOCUS-SMOOTH%20%E2%80%A2%20RESPONSIVE%20%E2%80%A2%20ACCESSIBLE-ff2a6d?style=for-the-badge&labelColor=0d0221" alt="focus" />
+
+</div>
+
+> ⚡ I'm a **Junior Web Developer** who loves creating **smooth, responsive and accessible** web experiences with **React, JavaScript, HTML & CSS**.
+
+| | Mission | Details |
+|:-:|:--|:--|
+| 🔭 | **Building** | Real-world projects in **e-commerce**, **AI** and **UI development** |
+| 🧩 | **Code philosophy** | **Clean, reusable code** and **user-friendly design** |
+| 🐛 | **Superpower** | Natural problem-solver: debugging tricky issues is my favourite kind of puzzle |
+| 🌱 | **Leveling up** | Full-stack skills: `Node` · `Express` · `MongoDB` · `Spring` |
+| 📚 | **Motto** | Always learning, always shipping |
 
 ```js
 const shantanu = {
@@ -75,12 +84,7 @@ const shantanu = {
 
 <br/>
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SHANTANUKULKARNI853&theme=2077" alt="stats" />
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SHANTANUKULKARNI853&theme=2077&utcOffset=5.5" alt="productive time" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=SHANTANUKULKARNI853&theme=dark&background=0D0221&border=FF2A6D&stroke=FF2A6D&ring=05D9E8&fire=FF2A6D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=05D9E8&sideLabels=05D9E8&dates=9CA3AF" alt="streak" />
 
 <br/>
 
@@ -95,7 +99,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Good design is as little design as possible."* — **Dieter Rams**
+> 💬 *"Talk is cheap. Show me the code."* — **Linus Torvalds**
 <!-- QUOTE:END -->
 
 </div>

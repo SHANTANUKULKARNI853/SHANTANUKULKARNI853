@@ -1,24 +1,130 @@
-# 💫 About Me:
-I'm a Junior Web Developer passionate about creating smooth, responsive, and accessible web experiences using React, JavaScript, HTML & CSS. 💻✨<br><br>A natural problem-solver 🔧—I love diving into challenges, debugging tricky issues, and building real-world projects in ecommerce, AI, and UI development. 🚀<br><br>I care about clean, reusable code 🧩, user-friendly design 🎨, and continuous learning 📚.<br><br>Soft-skill strengths I bring along:<br>💡 Resourcefulness<br>🗣️ Clear communication<br>🧘 Patience & resilience<br>🔍 Attention to detail<br>🤝 Teamwork & adaptability<br><br>Always curious, always building — excited to craft meaningful digital experiences! 🌐🔥
+<!-- ===================== HEADER ===================== -->
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shantanu%20Kulkarni&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Web%20Developer%20%7C%20React%20%7C%20UI%20%7C%20Problem%20Solver&descAlignY=60&descSize=18" alt="header" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_serious_black853) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/shantanu-kulkarni-a044a5297/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shantanukulkarni853@gmail.com) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Building+smooth+%26+responsive+web+apps;Crafting+accessible+user+experiences;Debugging+tricky+issues+for+fun;Always+curious.+Always+building." alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=SHANTANUKULKARNI853&theme=dark&hide_border=true&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=SHANTANUKULKARNI853&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=SHANTANUKULKARNI853&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact)
+<br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<img src="https://komarev.com/ghpvc/?username=SHANTANUKULKARNI853&label=Profile%20views&color=2c5364&style=flat-square" alt="profile views" />
+<img src="https://img.shields.io/github/followers/SHANTANUKULKARNI853?label=Followers&style=flat-square&color=2c5364" alt="followers" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SHANTANUKULKARNI853&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=SHANTANUKULKARNI853&icon=0&color=0)](https://visitcount.itsvg.in)
+
+## 👋 About Me
+
+I'm a **Junior Web Developer** who loves creating **smooth, responsive and accessible** web experiences with React, JavaScript, HTML & CSS.
+
+- 🔭 Building real-world projects in **e-commerce**, **AI** and **UI development**
+- 🧩 I care about **clean, reusable code** and **user-friendly design**
+- 🐛 A natural problem-solver: debugging tricky issues is my favourite kind of puzzle
+- 🌱 Currently deepening my full-stack skills (Node, Express, MongoDB, Spring)
+- 📚 Always learning, always shipping
+
+```js
+const shantanu = {
+  role: "Junior Web Developer",
+  focus: ["React", "JavaScript", "Accessible UI"],
+  buildingIn: ["E-commerce", "AI", "UI Development"],
+  softSkills: ["Resourcefulness", "Clear communication", "Patience & resilience", "Attention to detail", "Teamwork & adaptability"],
+  currentMood: "Curious & caffeinated ☕",
+  funFact: "I'll happily spend an hour hunting a one-character bug 🔍",
+};
+```
+
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&perline=8" alt="frontend" />
+&nbsp;
+<img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white" alt="React Router" />
+<img src="https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+
+**Backend & APIs**
+<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,java,spring,py&perline=8" alt="backend" />
+&nbsp;
+<img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens" alt="JWT" />
+<img src="https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101" alt="Socket.io" />
+
+**Databases**
+<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase&perline=8" alt="databases" />
+
+**Cloud & Deployment**
+<br/>
+<img src="https://skillicons.dev/icons?i=aws,vercel,netlify,heroku&perline=8" alt="cloud" />
+&nbsp;
+<img src="https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+
+**Tools & Testing**
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,npm,jest,postman&perline=8" alt="tools" />
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SHANTANUKULKARNI853&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" alt="stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHANTANUKULKARNI853&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" alt="top languages" />
+
+<br/>
+
+<img src="https://nirzak-streak-stats.vercel.app/?user=SHANTANUKULKARNI853&theme=tokyonight&hide_border=true" alt="streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHANTANUKULKARNI853&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" width="95%" />
+
+</div>
+
+---
+
+## 🏆 Top Contributed Repos
+
+<div align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=SHANTANUKULKARNI853&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="top contributions" />
+</div>
+
+---
+
+## 💬 Dev Quote of the Moment
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="dev quote" />
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shantanu-kulkarni-a044a5297/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shantanukulkarni853@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_serious_black853)
+
+<br/>
+
+⭐ *If you like what you see, drop a star on a repo, it makes my day!* ⭐
+
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
+
+<a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=SHANTANUKULKARNI853&icon=0&color=0" alt="visit count" /></a>
+</div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

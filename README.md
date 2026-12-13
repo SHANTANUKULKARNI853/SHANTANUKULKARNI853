@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Code never lies, comments sometimes do."* — **Ron Jeffries**
+> 💬 *"Fix the cause, not the symptom."* — **Steve Maguire**
 <!-- QUOTE:END -->
 
 </div>

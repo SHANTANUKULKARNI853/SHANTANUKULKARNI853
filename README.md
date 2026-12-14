@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Fix the cause, not the symptom."* — **Steve Maguire**
+> 💬 *"The function of good software is to make the complex appear to be simple."* — **Grady Booch**
 <!-- QUOTE:END -->
 
 </div>

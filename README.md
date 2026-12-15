@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"The function of good software is to make the complex appear to be simple."* — **Grady Booch**
+> 💬 *"Truth can only be found in one place: the code."* — **Robert C. Martin**
 <!-- QUOTE:END -->
 
 </div>

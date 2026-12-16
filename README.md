@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Truth can only be found in one place: the code."* — **Robert C. Martin**
+> 💬 *"Programming isn't about what you know; it's about what you can figure out."* — **Chris Pine**
 <!-- QUOTE:END -->
 
 </div>

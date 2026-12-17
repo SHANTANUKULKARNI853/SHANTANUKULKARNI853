@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Programming isn't about what you know; it's about what you can figure out."* — **Chris Pine**
+> 💬 *"A user interface is like a joke. If you have to explain it, it's not that good."* — **Martin LeBlanc**
 <!-- QUOTE:END -->
 
 </div>

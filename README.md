@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Deleted code is debugged code."* — **Jeff Sickel**
+> 💬 *"Simplicity is the soul of efficiency."* — **Austin Freeman**
 <!-- QUOTE:END -->
 
 </div>

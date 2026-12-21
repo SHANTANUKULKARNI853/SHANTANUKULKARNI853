@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Talk is cheap. Show me the code."* — **Linus Torvalds**
+> 💬 *"First, solve the problem. Then, write the code."* — **John Johnson**
 <!-- QUOTE:END -->
 
 </div>

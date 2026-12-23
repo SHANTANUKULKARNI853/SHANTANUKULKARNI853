@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Code is like humor. When you have to explain it, it's bad."* — **Cory House**
+> 💬 *"Make it work, make it right, make it fast."* — **Kent Beck**
 <!-- QUOTE:END -->
 
 </div>

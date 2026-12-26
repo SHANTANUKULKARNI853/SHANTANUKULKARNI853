@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Programs must be written for people to read, and only incidentally for machines to execute."* — **Harold Abelson**
+> 💬 *"Premature optimization is the root of all evil."* — **Donald Knuth**
 <!-- QUOTE:END -->
 
 </div>

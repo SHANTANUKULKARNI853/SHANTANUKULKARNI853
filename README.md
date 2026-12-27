@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Premature optimization is the root of all evil."* — **Donald Knuth**
+> 💬 *"The best way to predict the future is to invent it."* — **Alan Kay**
 <!-- QUOTE:END -->
 
 </div>

@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"The best way to predict the future is to invent it."* — **Alan Kay**
+> 💬 *"Everyone knows that debugging is twice as hard as writing a program in the first place."* — **Brian Kernighan**
 <!-- QUOTE:END -->
 
 </div>

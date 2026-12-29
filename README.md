@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Everyone knows that debugging is twice as hard as writing a program in the first place."* — **Brian Kernighan**
+> 💬 *"Before software can be reusable it first has to be usable."* — **Ralph Johnson**
 <!-- QUOTE:END -->
 
 </div>

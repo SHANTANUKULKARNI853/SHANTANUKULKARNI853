@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Perfection is achieved, not when there is nothing more to add, but when there is nothing left to take away."* — **Antoine de Saint-Exupery**
+> 💬 *"The only way to learn a new programming language is by writing programs in it."* — **Dennis Ritchie**
 <!-- QUOTE:END -->
 
 </div>

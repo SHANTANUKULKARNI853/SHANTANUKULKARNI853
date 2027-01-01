@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"The only way to learn a new programming language is by writing programs in it."* — **Dennis Ritchie**
+> 💬 *"Software is eating the world."* — **Marc Andreessen**
 <!-- QUOTE:END -->
 
 </div>

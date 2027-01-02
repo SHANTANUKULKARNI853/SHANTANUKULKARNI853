@@ -93,7 +93,7 @@ const shantanu = {
 <div align="center">
 
 <!-- QUOTE:START -->
-> 💬 *"Software is eating the world."* — **Marc Andreessen**
+> 💬 *"Good design is as little design as possible."* — **Dieter Rams**
 <!-- QUOTE:END -->
 
 </div>
